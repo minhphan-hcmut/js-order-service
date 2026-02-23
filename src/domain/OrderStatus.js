@@ -1,9 +1,9 @@
 'use strict'
 
 const OrderStatus = Object.freeze({
-    PENDING: 'Pending',
-    CONFIRMED: 'Confirm',
-    CANCELLED: 'Cancelled',
+    PENDING: 'PENDING',
+    CONFIRMED: 'COMFIRMED',
+    CANCELLED: 'CANCELLED',
 });
 
 
