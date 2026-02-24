@@ -6,4 +6,5 @@ class OrderRepository {
     async findById(id) {
         throw new Error('Method not implemented');
     }
-}export default OrderRepository;
+}
+export default OrderRepository;

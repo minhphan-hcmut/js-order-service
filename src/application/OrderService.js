@@ -1,4 +1,4 @@
-import Order from "../domain/Order"
+import Order from "../domain/Order.js"
 
 class OrderService {
     constructor(orderRepository) {
@@ -23,11 +23,13 @@ class OrderService {
         const order = await this.getOrder(id);
         order.confirm();
         await this.orderRepository.save(order);
+        return order;
     }
     async cancelOrder(id) {
         const order = await this.getOrder(id);
         order.cancel();
         await this.orderRepository.save(order);
+        return order;
     }
 }
 

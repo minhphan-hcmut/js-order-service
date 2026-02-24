@@ -1,7 +1,7 @@
 'use strict'
 
-import OrderError from "./errors/OrderError";
-import OrderStatus from "./OrderStatus";
+import OrderError from "./errors/OrderError.js";
+import OrderStatus from "./OrderStatus.js";
 
 
 const hasName = (item) => item.name !== null;
